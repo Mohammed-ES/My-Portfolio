@@ -33,7 +33,7 @@ export default function About() {
           >
             <div className="space-y-6">
               <p className="text-gray-300 text-lg leading-relaxed">
-                I'm Mohammed El Ouazzani, a dedicated 1st-year Computer Science student with a passion 
+                I&apos;m Mohammed El Ouazzani, a dedicated 1st-year Computer Science student with a passion 
                 for creating innovative digital solutions and exploring the fascinating world of cybersecurity.
                 My journey in technology started with curiosity and has evolved into a commitment to excellence.
               </p>
@@ -109,7 +109,7 @@ export default function About() {
                 transition={{ duration: 0.6, delay: 0.7 }}
                 className="text-gray-300 italic"
               >
-                "Always learning, always growing, always securing the digital future."
+                &quot;Always learning, always growing, always securing the digital future.&quot;
               </motion.p>
             </div>
           </motion.div>
