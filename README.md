@@ -159,8 +159,6 @@ my-portfolio/
 ##  Acknowledgments
 
 <div align="center">
-
-**Special thanks to:**
 - [Next.js Team](https://nextjs.org/) for the amazing framework
 - [Vercel](https://vercel.com/) for seamless deployment
 - [Framer Motion](https://www.framer.com/motion/) for beautiful animations
