@@ -4,12 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&random=false&width=600&lines=Full+Stack+Developer;Computer+Science+Student;Building+Modern+Web+Solutions" alt="Typing SVG" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Mohammed--ES-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohammed-ES)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-elouazzani)
-
-<img src="https://komarev.com/ghpvc/?username=Mohammed-ES&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-
 ---
 
 ### 🎨 Modern • 🚀 Fast • 📱 Responsive • ✨ Animated
@@ -61,48 +55,199 @@ A cutting-edge portfolio showcasing my journey in full-stack development, featur
 
 <div align="center">
 
-### Frontend Technologies
+### 🎯 Core Technologies
 
-<p>
-  <img src="https://img.shields.io/badge/Next.js-14.2-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-5.8-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Framer_Motion-11.18-FF0055?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
-</p>
+<table>
+<thead>
+<tr>
+<th width="120">Technology</th>
+<th width="100">Version</th>
+<th width="80">Logo</th>
+<th>Description & Purpose</th>
+</tr>
+</thead>
+<tbody>
 
-### Development Tools
+<!-- Frontend Framework -->
+<tr>
+<td><strong>Next.js</strong></td>
+<td><code>14.2.0</code></td>
+<td><img src="https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white" /></td>
+<td>React framework with App Router for server-side rendering, static site generation, and optimal performance</td>
+</tr>
 
-<p>
-  <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
-  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
-</p>
+<!-- UI Library -->
+<tr>
+<td><strong>React</strong></td>
+<td><code>18.3.1</code></td>
+<td><img src="https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black" /></td>
+<td>JavaScript library for building interactive user interfaces with component-based architecture</td>
+</tr>
 
-### Deployment & Hosting
+<!-- Type Safety -->
+<tr>
+<td><strong>TypeScript</strong></td>
+<td><code>5.8.3</code></td>
+<td><img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" /></td>
+<td>Strongly typed programming language that builds on JavaScript, ensuring code quality and maintainability</td>
+</tr>
 
-<p>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
+<!-- Styling -->
+<tr>
+<td><strong>Tailwind CSS</strong></td>
+<td><code>3.4.17</code></td>
+<td><img src="https://img.shields.io/badge/-Tailwind-38B2AC?style=flat&logo=tailwind-css&logoColor=white" /></td>
+<td>Utility-first CSS framework for rapid UI development with responsive design patterns</td>
+</tr>
+
+<!-- Animations -->
+<tr>
+<td><strong>Framer Motion</strong></td>
+<td><code>11.18.2</code></td>
+<td><img src="https://img.shields.io/badge/-Framer-FF0055?style=flat&logo=framer&logoColor=white" /></td>
+<td>Production-ready animation library for React with smooth transitions and gesture support</td>
+</tr>
+
+<!-- Icons -->
+<tr>
+<td><strong>React Icons</strong></td>
+<td><code>5.5.0</code></td>
+<td><img src="https://img.shields.io/badge/-Icons-E91E63?style=flat&logo=react&logoColor=white" /></td>
+<td>Popular icon library including Font Awesome, Material Design, and Simple Icons collections</td>
+</tr>
+
+</tbody>
+</table>
+
+### 🔧 Development Tools
+
+<table>
+<thead>
+<tr>
+<th width="120">Tool</th>
+<th width="100">Version</th>
+<th width="80">Logo</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td><strong>ESLint</strong></td>
+<td><code>8.x</code></td>
+<td><img src="https://img.shields.io/badge/-ESLint-4B32C3?style=flat&logo=eslint&logoColor=white" /></td>
+<td>JavaScript linter for identifying and fixing code quality issues</td>
+</tr>
+
+<tr>
+<td><strong>PostCSS</strong></td>
+<td><code>8.5.6</code></td>
+<td><img src="https://img.shields.io/badge/-PostCSS-DD3A0A?style=flat&logo=postcss&logoColor=white" /></td>
+<td>CSS transformation tool with Autoprefixer for browser compatibility</td>
+</tr>
+
+<tr>
+<td><strong>Git</strong></td>
+<td><code>Latest</code></td>
+<td><img src="https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white" /></td>
+<td>Version control system for tracking changes and collaboration</td>
+</tr>
+
+<tr>
+<td><strong>npm</strong></td>
+<td><code>10.x</code></td>
+<td><img src="https://img.shields.io/badge/-npm-CB3837?style=flat&logo=npm&logoColor=white" /></td>
+<td>Package manager for JavaScript dependencies</td>
+</tr>
+
+</tbody>
+</table>
+
+### ☁️ Deployment & Hosting
+
+<table>
+<thead>
+<tr>
+<th width="120">Platform</th>
+<th width="100">Type</th>
+<th width="80">Logo</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td><strong>Vercel</strong></td>
+<td><code>Cloud</code></td>
+<td><img src="https://img.shields.io/badge/-Vercel-000000?style=flat&logo=vercel&logoColor=white" /></td>
+<td>Serverless deployment platform optimized for Next.js with automatic CI/CD</td>
+</tr>
+
+<tr>
+<td><strong>GitHub</strong></td>
+<td><code>Repository</code></td>
+<td><img src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white" /></td>
+<td>Code hosting platform with version control and collaboration features</td>
+</tr>
+
+</tbody>
+</table>
 
 </div>
 
 ---
 
-## 📸 Preview
+## 👨‍💻 About
 
 <div align="center">
 
-### 🎯 Hero Section with 3D Laptop
-![Hero Section](https://via.placeholder.com/800x400/0f172a/0ea5e9?text=Interactive+3D+Laptop+Animation)
+### Hi there! I'm Mohammed El Ouazzani 👋
 
-### 💼 Projects Showcase
-![Projects](https://via.placeholder.com/800x400/1e293b/0ea5e9?text=Modern+Project+Cards+with+Pagination)
+```typescript
+const developer = {
+  name: "Mohammed El Ouazzani",
+  role: "Full Stack Developer",
+  location: "Salé, Morocco 🇲🇦",
+  education: "Computer Science Student",
+  
+  currentFocus: [
+    "Building modern web applications",
+    "Learning advanced React patterns",
+    "Exploring cloud technologies",
+    "Contributing to open source"
+  ],
+  
+  techStack: {
+    frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+    backend: ["Node.js", "PHP", "Laravel"],
+    databases: ["MySQL", "MongoDB", "PostgreSQL"],
+    tools: ["Git", "Docker", "Vercel", "VS Code"]
+  },
+  
+  passions: [
+    "Problem solving 🧩",
+    "Clean code 📝",
+    "UI/UX design 🎨",
+    "Continuous learning 📚"
+  ],
+  
+  quote: "Code is poetry written in logic 💭"
+};
+```
 
-### 🎨 Smooth Animations
-![Animations](https://via.placeholder.com/800x400/0f172a/0ea5e9?text=Framer+Motion+Powered+Transitions)
+### 🎓 Journey
+
+- 🎯 **Mission**: Creating impactful digital solutions that solve real-world problems
+- 🌱 **Currently Learning**: Advanced TypeScript patterns, System Design, Cloud Architecture
+- 💡 **Philosophy**: Write code that speaks for itself, design experiences that delight users
+- 🤝 **Open to**: Collaborations, freelance opportunities, and interesting projects
+
+### 📈 Experience Highlights
+
+- 💼 **5+ Projects** developed from concept to deployment
+- 🛠️ **10+ Technologies** mastered across full-stack development
+- 🎨 **Modern UI/UX** with focus on accessibility and performance
+- 🚀 **Production-Ready** applications with scalable architecture
 
 </div>
 
