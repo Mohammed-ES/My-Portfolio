@@ -1,0 +1,9 @@
+# CV Placeholder
+
+This is a placeholder for Mohammed El Ouazzani's CV.
+Please replace this file with the actual CV PDF.
+
+To replace:
+1. Save your CV as "CV_Mohammed_El_Ouazzani.pdf"
+2. Place it in the /public directory
+3. Ensure the link in the Hero component points to the correct file path
