@@ -51,7 +51,63 @@ A cutting-edge portfolio showcasing my journey in full-stack development, featur
 
 ---
 
-## 🛠️ Tech Stack
+## �‍💻 About Me
+
+<div align="center">
+
+### Hi there! I'm Mohammed El Ouazzani 👋
+
+```typescript
+const developer = {
+  name: "Mohammed El Ouazzani",
+  role: "Full Stack Developer",
+  location: "Salé, Morocco 🇲🇦",
+  education: "Computer Science Student",
+  
+  currentFocus: [
+    "Building modern web applications",
+    "Learning advanced React patterns",
+    "Exploring cloud technologies",
+    "Contributing to open source"
+  ],
+  
+  techStack: {
+    frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+    backend: ["Node.js", "PHP", "Laravel"],
+    databases: ["MySQL", "MongoDB", "PostgreSQL"],
+    tools: ["Git", "Docker", "Vercel", "VS Code"]
+  },
+  
+  passions: [
+    "Problem solving 🧩",
+    "Clean code 📝",
+    "UI/UX design 🎨",
+    "Continuous learning 📚"
+  ],
+  
+  quote: "Code is poetry written in logic 💭"
+};
+```
+
+### 🎓 My Journey
+
+- 🎯 **Mission**: Creating impactful digital solutions that solve real-world problems
+- 🌱 **Currently Learning**: Advanced TypeScript patterns, System Design, Cloud Architecture
+- 💡 **Philosophy**: Write code that speaks for itself, design experiences that delight users
+- 🤝 **Open to**: Collaborations, freelance opportunities, and interesting projects
+
+### 📈 Experience Highlights
+
+- 💼 **5+ Projects** developed from concept to deployment
+- 🛠️ **10+ Technologies** mastered across full-stack development
+- 🎨 **Modern UI/UX** with focus on accessibility and performance
+- 🚀 **Production-Ready** applications with scalable architecture
+
+</div>
+
+---
+
+## �🛠️ Tech Stack
 
 <div align="center">
 
@@ -194,60 +250,6 @@ A cutting-edge portfolio showcasing my journey in full-stack development, featur
 </table>
 
 </div>
-
----
-
-## 👨‍💻 About
-
-<div align="center">
-
-### Hi there! I'm Mohammed El Ouazzani 👋
-
-```typescript
-const developer = {
-  name: "Mohammed El Ouazzani",
-  role: "Full Stack Developer",
-  location: "Salé, Morocco 🇲🇦",
-  education: "Computer Science Student",
-  
-  currentFocus: [
-    "Building modern web applications",
-    "Learning advanced React patterns",
-    "Exploring cloud technologies",
-    "Contributing to open source"
-  ],
-  
-  techStack: {
-    frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-    backend: ["Node.js", "PHP", "Laravel"],
-    databases: ["MySQL", "MongoDB", "PostgreSQL"],
-    tools: ["Git", "Docker", "Vercel", "VS Code"]
-  },
-  
-  passions: [
-    "Problem solving 🧩",
-    "Clean code 📝",
-    "UI/UX design 🎨",
-    "Continuous learning 📚"
-  ],
-  
-  quote: "Code is poetry written in logic 💭"
-};
-```
-
-### 🎓 Journey
-
-- 🎯 **Mission**: Creating impactful digital solutions that solve real-world problems
-- 🌱 **Currently Learning**: Advanced TypeScript patterns, System Design, Cloud Architecture
-- 💡 **Philosophy**: Write code that speaks for itself, design experiences that delight users
-- 🤝 **Open to**: Collaborations, freelance opportunities, and interesting projects
-
-### 📈 Experience Highlights
-
-- 💼 **5+ Projects** developed from concept to deployment
-- 🛠️ **10+ Technologies** mastered across full-stack development
-- 🎨 **Modern UI/UX** with focus on accessibility and performance
-- 🚀 **Production-Ready** applications with scalable architecture
 
 </div>
 
@@ -431,191 +433,3 @@ Special thanks to:
 
 </div>
 
-
-## 🌟 Démo en Ligne
-
-🔗 **[Voir le Portfolio en Direct](https://votre-portfolio.vercel.app)**
-
-## ✨ Fonctionnalités
-
-- 🎭 **Animations Fluides** - Transitions et animations avec Framer Motion
-- 📱 **Design Responsive** - Parfaitement adapté mobile, tablette et desktop
-- 🚀 **Performance Optimale** - Temps de chargement ultra-rapide avec Next.js 14
-- 💻 **Laptop 3D Animé** - Showcase interactif des compétences techniques
-- 🎨 **UI Moderne** - Design épuré avec palette de couleurs personnalisée
-- 🌓 **Thème Sombre** - Interface élégante et professionnelle
-- ⚡ **TypeScript** - Code entièrement typé pour une meilleure maintenabilité
-
-## 📸 Aperçu
-
-### Hero Section
-- Animation de bienvenue fluide au chargement
-- Laptop 3D avec rotation automatique des catégories de compétences
-- Liens sociaux interactifs (GitHub, LinkedIn)
-
-### Projects Section  
-- 5 projets professionnels présentés
-- Images hébergées sur Imgur pour des performances optimales
-- Technologies affichées avec icônes colorées
-- Système de pagination élégant
-
-### Autres Sections
-- About: Présentation personnelle et parcours
-- Skills: Compétences techniques organisées par catégories
-- Contact: Formulaire de contact et informations
-
-## 🎨 Palette de Couleurs
-
-| Couleur | Hex | Usage |
-|---------|-----|-------|
-| **Petrol Blue** | `#0f172a` | Fond principal, textes |
-| **Dark Blue** | `#1e293b` | Cartes, sections |
-| **Sky Blue** | `#0ea5e9` | Accents, hover effects |
-| **Gray** | `#64748B` | Textes secondaires |
-
-## �️ Technologies Utilisées
-
-### Frontend
-- **Next.js 14** - Framework React avec App Router
-- **React 18** - Bibliothèque UI
-- **TypeScript** - Typage statique
-- **Tailwind CSS** - Framework CSS utility-first
-- **Framer Motion** - Animations et transitions
-- **React Icons** - Bibliothèque d'icônes (Simple Icons, Font Awesome)
-
-### Outils & Déploiement
-- **Vercel** - Plateforme de déploiement
-- **Git/GitHub** - Contrôle de version
-- **ESLint** - Linter JavaScript/TypeScript
-- **PostCSS** - Transformation CSS
-
-## 🚀 Installation & Lancement
-
-### Prérequis
-- Node.js 18+ et npm installés
-
-### Installation
-
-\`\`\`bash
-# Cloner le repository
-git clone https://github.com/Mohammed-ES/my-portfolio.git
-
-# Accéder au dossier
-cd my-portfolio
-
-# Installer les dépendances
-npm install
-\`\`\`
-
-### Développement
-
-\`\`\`bash
-# Lancer le serveur de développement
-npm run dev
-
-# Ouvrir http://localhost:3000
-\`\`\`
-
-### Production
-
-\`\`\`bash
-# Créer le build de production
-npm run build
-
-# Lancer la version de production
-npm start
-\`\`\`
-
-## 📁 Structure du Projet
-
-\`\`\`
-my-portfolio/
-├── app/                      # Application Next.js (App Router)
-│   ├── layout.tsx           # Layout principal
-│   ├── page.tsx             # Page d'accueil
-│   ├── globals.css          # Styles globaux
-│   └── icon.svg             # Favicon
-├── components/              # Composants React
-│   ├── Header.tsx           # Navigation
-│   ├── Hero.tsx             # Section hero
-│   ├── About.tsx            # Section à propos
-│   ├── Skills.tsx           # Compétences
-│   ├── Projects.tsx         # Projets
-│   ├── Contact.tsx          # Formulaire contact
-│   ├── Footer.tsx           # Pied de page
-│   ├── WelcomeScreen.tsx    # Animation de bienvenue
-│   ├── Laptop3D.tsx         # Laptop 3D animé
-│   └── Canvas3D.tsx         # Fond particules 3D
-├── public/                  # Fichiers statiques
-│   └── CV_Mohammed_El_Ouazzani.pdf
-├── .github/                 # Configuration GitHub
-├── next.config.js           # Configuration Next.js
-├── tailwind.config.ts       # Configuration Tailwind
-└── tsconfig.json            # Configuration TypeScript
-\`\`\`
-
-## 🎯 Projets Présentés
-
-1. **VehicSmart** - Système de gestion de flotte automobile
-2. **EduLearn Platform** - Plateforme de prise de notes éducative
-3. **SpeakTrans** - Application de traduction vocale en temps réel
-4. **CoursFlow Platform** - Plateforme de gestion de cours en ligne
-5. **Portfolio** - Ce site web
-
-## 📫 Contact
-
-- 📧 Email: elouazzanimohammed3@gmail.com
-- 💼 LinkedIn: [Mohammed El Ouazzani](https://www.linkedin.com/in/mohammed-elouazzani)
-- 🐙 GitHub: [@Mohammed-ES](https://github.com/Mohammed-ES)
-- 📍 Localisation: Salé, Maroc
-
-## 📄 Licence
-
-Ce projet est sous licence MIT. Vous êtes libre de l'utiliser comme inspiration pour votre propre portfolio!
-
-## � Remerciements
-
-- Design inspiré par les portfolios modernes de développeurs
-- Icônes fournies par [React Icons](https://react-icons.github.io/react-icons/)
-- Animations avec [Framer Motion](https://www.framer.com/motion/)
-- Hébergement par [Vercel](https://vercel.com)
-
----
-
-⭐ Si ce projet vous a aidé, n'hésitez pas à lui donner une étoile sur GitHub!
-
-**Développé avec ❤️ par Mohammed El Ouazzani**
-
-- **React Icons** - For consistent iconography
-
-## 📦 Project Structure
-
-\`\`\`
-my-portfolio/
-├── app/
-│   ├── globals.css
-│   ├── layout.tsx
-│   └── page.tsx
-├── components/
-│   ├── About.tsx
-│   ├── Contact.tsx
-│   ├── Footer.tsx
-│   ├── Header.tsx
-│   ├── Hero.tsx
-│   ├── Projects.tsx
-│   └── Skills.tsx
-├── public/
-│   ├── images/
-│   └── CV_Mohammed_El_Ouazzani.pdf
-└── ...config files
-\`\`\`
-
-## 🎯 Contact
-
-- **Email**: mohammedelouazzani.dev@gmail.com
-- **GitHub**: [Mohammed-ES](https://github.com/Mohammed-ES)
-- **LinkedIn**: [Mohammed El Ouazzani](https://www.linkedin.com/in/elouazzani-mohammed-556b03343)
-
----
-
-Built with ❤️ by Mohammed El Ouazzani
