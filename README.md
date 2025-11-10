@@ -156,16 +156,13 @@ my-portfolio/
 
 ---
 
-##  Acknowledgments
+## Acknowledgments
 
-<div align="center">
-- [Next.js Team](https://nextjs.org/) for the amazing framework
-- [Vercel](https://vercel.com/) for seamless deployment
-- [Framer Motion](https://www.framer.com/motion/) for beautiful animations
-- [React Icons](https://react-icons.github.io/react-icons/) for the icon library
-- [Tailwind CSS](https://tailwindcss.com/) for the utility-first CSS framework
-
-</div>
+- [Next.js Team](https://nextjs.org/) — for the amazing framework  
+- [Vercel](https://vercel.com/) — for seamless deployment  
+- [Framer Motion](https://www.framer.com/motion/) — for beautiful animations  
+- [React Icons](https://react-icons.github.io/react-icons/) — for the icon library  
+- [Tailwind CSS](https://tailwindcss.com/) — for the utility-first CSS framework
 
 ---
 
