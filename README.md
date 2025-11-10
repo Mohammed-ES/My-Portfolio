@@ -13,44 +13,6 @@ A cutting-edge portfolio showcasing my journey in full-stack development, featur
 </div>
 
 ---
-
-##  Features
-
-<table>
-  <tr>
-    <td>
-      <h3> 3D Interactive Laptop</h3>
-      <p>Rotating skill categories with smooth transitions</p>
-    </td>
-    <td>
-      <h3> Lightning Fast</h3>
-      <p>Built with Next.js 14 for optimal performance</p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3> Modern Design</h3>
-      <p>Dark theme with elegant UI/UX patterns</p>
-    </td>
-    <td>
-      <h3> Fully Responsive</h3>
-      <p>Seamless experience across all devices</p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3> Smooth Animations</h3>
-      <p>Framer Motion powered transitions</p>
-    </td>
-    <td>
-      <h3> Project Showcase</h3>
-      <p>5 professional projects with pagination</p>
-    </td>
-  </tr>
-</table>
-
----
-
 ##  Tech Stack
 
 <div align="center">
