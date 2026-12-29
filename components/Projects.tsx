@@ -1,16 +1,23 @@
 'use client'
 
 import { useState } from 'react'
-import Stack from './Stack'
 import Image from 'next/image'
 import Link from 'next/link'
-import { FiArrowLeft, FiArrowRight, FiArrowUpRight } from 'react-icons/fi'
+import { FiPlay, FiArrowLeft, FiArrowRight, FiArrowUpRight } from 'react-icons/fi'
 import Reveal from './Reveal'
 import Roll from './Roll'
 import { projects, type Project } from './work'
 
 function Gallery({ project }: { project: Project }) {
   const [selected, setSelected] = useState(0)
+  if (project.layout === 'phones') return <figure className="gallery phone-pair">
+    {project.media.map(([image, name]) =>
+      <a key={image} href={'/images/'+image} target="_blank" rel="noopener noreferrer"
+        aria-label={'Open Atlas Cars Mobile — '+name}>
+        <Image src={'/images/'+image} alt={project.title+' — '+name}
+          width={629} height={1280} sizes="(max-width:760px) 40vw, 230px"/>
+      </a>)}
+  </figure>
   const [file, label] = project.media[selected]
   return <figure className="gallery">
     {file.endsWith('.mp4') ?
@@ -23,7 +30,9 @@ function Gallery({ project }: { project: Project }) {
       </a>}
     {(project.media.length > 1 || project.caption) && <figcaption>
       {project.media.length > 1 && project.media.map(([image,caption],i) =>
-        <button type="button" key={image} aria-pressed={i===selected} onClick={()=>setSelected(i)}>{caption}</button>)}
+        <button type="button" key={image} aria-pressed={i===selected} onClick={()=>setSelected(i)}>
+          {image.endsWith('.mp4') && <FiPlay aria-hidden="true" />}{caption}
+        </button>)}
       {project.caption}
     </figcaption>}
   </figure>
@@ -47,7 +56,8 @@ export default function Projects({ all = false }: { all?: boolean }) {
           <Gallery key={project.title} project={project} />
           <div>
             <div key={project.title} className="project-copy">
-              <h3 id={project.id}>{project.title}</h3><p>{project.description}</p>{all ? <Stack tools={project.tools} /> :
+              <h3 id={project.id}>{project.title}</h3><p>{project.description}</p>
+              {!all &&
                 <dl className="project-meta">
                   <div><dt>Project</dt><dd>{String(index+1).padStart(2,'0')} / {projects.length}</dd></div>
                   <div><dt>Service</dt><dd>{project.service}</dd></div>
