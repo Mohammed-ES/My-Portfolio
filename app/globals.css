@@ -126,9 +126,6 @@ footer nav a > span:last-child { margin-left:auto; font-size:14px }
 @media(max-width:760px) {
   header { height:76px }
   .brand { font-size:clamp(14px,4vw,20px); margin-right:auto; gap:3px }
-  header button { display:block; order:2; font-size:24px; padding:10px 0 10px 15px }
-  header nav { display:none; position:absolute; top:100%; background:#121212; width:100%; border-radius:16px; padding:24px }
-  header nav.open { display:grid; gap:20px }
   .pill { padding:13px 16px; gap:6px }
   .actions,header,.bottom { font-size:14px; gap:14px }
   .hero { display:flex; flex-direction:column-reverse; min-height:0; padding:112px 0 0 }
@@ -206,15 +203,14 @@ header { animation:rise .65s 1.9s both }
 .service[open]::details-content { height:auto; opacity:1; overflow:visible }
 .service-body { min-width:0 }
 #services a { display:inline-flex; gap:10px; align-items:center }
-#services a > span:last-child { transition:transform .35s }
-#services a:is(:hover,:focus-visible) > span:last-child { transform:translate(4px,-4px) }
+#services a > svg { transition:transform .35s }
+#services a:is(:hover,:focus-visible) > svg { transform:translate(4px,-4px) }
 #work .center :is(h1,h2) { white-space:nowrap; font-size:clamp(32px,9vw,72px); animation:none }
 #work .center :is(h1,h2) em { display:inline; font-size:1em }
 .service-body { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:8%; padding:12px 0 24px }
 .service-body p,.project p { margin-bottom:20px }
 .stack { display:flex; gap:8px; flex-wrap:wrap }
 .stack li { padding:7px 14px; border:1px solid #393939; border-radius:30px; background:#101010 }
-header nav.open { animation:rise .48s ease-out }
 .contact-card label:focus-within { color:var(--orange) }
 .contact-card :is(input,select,textarea) { color:white; transition:border-color .2s }
 .contact-card :is(input,select,textarea):hover { border-color:#666 }
@@ -243,7 +239,6 @@ header nav.open { animation:rise .48s ease-out }
   .contact-info address > * { gap:8px }
   header { gap:5px }
   header .pill { padding:10px 12px; font-size:13px }
-  header button { padding-left:4px }
 }
 @media(prefers-reduced-motion:reduce) {
   .curtain { display:none }
@@ -258,9 +253,25 @@ header nav.open { animation:rise .48s ease-out }
 .logo:is(:hover,:focus) span { opacity:1 }
 .process h2,.faq h2 { margin:14px 0 18px }
 .process > div:first-child p { max-width:345px }
-.steps { margin-top:64px; display:grid; grid-template-columns:repeat(3,1fr); gap:9% }
+.steps { margin-top:64px; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:3% }
 .step { padding:0 0 5px 24px; border-left:1px solid #222 }
-.step video { width:100%; height:200px; object-fit:contain; object-position:left center; margin-bottom:42px }
+.step video,.architecture { width:100%; height:200px; object-fit:contain; object-position:left center; margin-bottom:42px }
+@media(min-width:761px) and (max-width:1100px) {
+  .steps { grid-template-columns:repeat(2,minmax(0,1fr)); gap:44px 5% }
+}
+.architecture { display:grid; place-items:center; perspective:560px }
+.architecture i {
+  grid-area:1/1; width:102px; aspect-ratio:1; border-radius:19%; border:2px solid #b4f9ff;
+  background:linear-gradient(125deg,#58fffcca,#30206766 28%,#534fff4d 58%,#eb58ffb0 88%,#ffc885);
+  box-shadow:inset 0 0 15px #87e9ff88,0 3px 1px #654ceb,0 6px 12px #25125e;
+  transform:translateY(var(--offset,0px)) rotateX(62deg) rotateZ(45deg);
+  animation:stack-turn 6s ease-in-out infinite alternate;
+}
+.architecture i:first-child { --offset:33px }
+.architecture i:last-child { --offset:-33px }
+@keyframes stack-turn {
+  to { transform:translateY(var(--offset,0px)) rotateX(53deg) rotateZ(120deg) }
+}
 .step h3,.faq-item h3 { font-size:clamp(21px,2vw,26px); letter-spacing:-.045em }
 .step p,.faq p { font-size:16px; margin-top:15px }
 .faq { max-width:960px }
@@ -278,7 +289,7 @@ header nav.open { animation:rise .48s ease-out }
 .answer a { color:var(--orange) }
 @media(max-width:760px) {
   .steps { grid-template-columns:1fr; gap:42px; margin-top:42px }
-  .step video { height:160px; margin-bottom:20px }
+  .step video,.architecture { height:160px; margin-bottom:20px }
   .faq-item { padding:0 16px; margin-bottom:14px }
   .faq-item button { font-size:18px; gap:12px }
   .faq-item button span { width:30px; height:30px }
@@ -308,7 +319,7 @@ input[aria-invalid=true] + .phone-help { color:#ff987c }
 .preview img { width:100%; height:auto; aspect-ratio:8/5; object-fit:contain; transition:transform .4s; animation:appear .4s }
 .preview:hover img { transform:scale(1.025) }
 .gallery figcaption { display:flex; flex-wrap:wrap; gap:6px; margin-top:14px; font-size:14px; color:#aaa }
-.gallery button { border-radius:40px; padding:8px 12px; border:1px solid #373737 }
+.gallery button { display:inline-flex; align-items:center; gap:6px; min-height:42px; border-radius:40px; padding:8px 12px; border:1px solid #373737 }
 .gallery button[aria-pressed=true] { background:#fff; color:#111 }
 .gallery button:hover { border-color:var(--orange) }
 @media(max-width:430px) {
@@ -367,4 +378,72 @@ main:not(.work-page) #work .project { border:0; padding:12px 0 0; gap:5% }
 }
 @media(prefers-reduced-motion:reduce) {
   .idea-button:hover,.pill:hover,.project .controls button:hover { transform:none }
+}
+
+/* Touch navigation */
+.menu-toggle {
+  width:46px; height:46px; flex:none; align-items:center; justify-content:center;
+  border-radius:50%; background:#151515; border:1px solid #3c3c3c; font-size:22px;
+}
+.menu-toggle:active { transform:scale(.93) }
+html:has(#mobile-menu[open]) { overflow:hidden }
+#mobile-menu {
+  margin:0 0 0 auto; padding:0; border:0; width:min(100%,520px); max-width:none;
+  height:100vh; height:100dvh; max-height:none; overflow:auto; overscroll-behavior:contain;
+  color:white; background:#080808;
+}
+#mobile-menu[open] { animation:menu-enter .32s cubic-bezier(.22,.8,.22,1) }
+#mobile-menu::backdrop { background:#000b; backdrop-filter:blur(9px) }
+.menu-panel {
+  min-height:100%; display:flex; flex-direction:column;
+  background:radial-gradient(ellipse at 95% 115%,#742200,transparent 38%);
+  padding: max(16px,env(safe-area-inset-top)) max(6%,env(safe-area-inset-right)) max(26px,env(safe-area-inset-bottom)) max(6%,env(safe-area-inset-left));
+}
+.menu-top,.menu-email,#mobile-menu nav a { display:flex; align-items:center; justify-content:space-between }
+.menu-top .menu-toggle { display:flex }
+#mobile-menu nav { margin-block:auto; padding-block:32px }
+#mobile-menu nav a {
+  gap:18px; border-bottom:1px solid #ffffff26; min-height:60px;
+  font-size:clamp(32px,10vw,48px); line-height:1.1; letter-spacing:-.065em;
+  padding-block:clamp(12px,2.35dvh,25px); animation:menu-link .38s ease-out both;
+}
+#mobile-menu small { color:var(--orange); font-size:13px; letter-spacing:0 }
+#mobile-menu nav svg { margin-left:auto; color:#999; font-size:.58em; transition:transform .25s }
+#mobile-menu nav a:is(:active,:focus-visible,:hover) svg { color:var(--orange); transform:translate(2px,-2px) }
+.menu-email { font-size:clamp(13px,4vw,18px); min-height:44px; letter-spacing:-.035em }
+.menu-email svg { color:var(--orange); flex:none }
+@keyframes menu-enter { from { transform:translateX(30px); opacity:0 } }
+@keyframes menu-link { from { transform:translateY(16px); opacity:0 } }
+@media(max-width:1024px) {
+  header { height:calc(80px + env(safe-area-inset-top)); padding-top:env(safe-area-inset-top); gap:10px }
+  header nav { display:none }
+  header .menu-toggle { display:flex }
+  header .pill { min-height:44px; margin-left:auto; padding:10px 16px; font-size:15px; gap:6px }
+  .brand { font-size:clamp(19px,4.8vw,25px) }
+  .gallery button { min-height:44px }
+  .service-body p { margin-top:0 }
+}
+@media(max-width:370px) {
+  header { gap:6px }
+  header .pill { font-size:13px; padding-inline:10px }
+  .brand { font-size:17px }
+}
+@media(max-height:500px) and (orientation:landscape) {
+  #mobile-menu { width:100% }
+  #mobile-menu nav { display:grid; grid-template-columns:1fr 1fr; gap:0 32px; padding-block:12px }
+  #mobile-menu nav a { font-size:25px; min-height:48px; padding-block:8px }
+  .menu-panel { padding-block:10px }
+}
+
+.phone-pair {
+  display:flex; justify-content:center; gap:5%; padding:5% 6%; border-radius:16px;
+  background:radial-gradient(ellipse at 80% 85%,#69472966,transparent 65%),linear-gradient(135deg,#1a3032,#101010 65%);
+}
+.project .phone-pair a {
+  display:block; width:43%; padding:0; margin:0; border:1px solid #ffffff30;
+  border-radius:clamp(12px,2vw,24px); overflow:hidden; box-shadow:0 12px 24px #0008;
+}
+.phone-pair img { width:100%; height:auto }
+@media(hover:hover) and (prefers-reduced-motion:no-preference) {
+  .phone-pair a:hover { transform:translateY(-5px) }
 }
