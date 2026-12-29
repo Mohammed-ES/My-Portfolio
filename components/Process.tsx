@@ -5,9 +5,14 @@ import { useReducedMotion } from 'framer-motion'
 import Reveal from './Reveal'
 
 const steps = [
-  ['Research', 'I start with the people who’ll use the product. For a course platform, that means mapping what students and teachers each need to do.'],
-  ['Design', 'I sketch the key screens and build a prototype. We walk through a real task together and refine any confusing steps.'],
-  ['Development', 'I connect the interface to the API, write unit tests and check performance with k6 before deployment.'],
+  { title: 'Research', video: 0,
+    description: 'I talk to the people who will use the product and map out their tasks. For a rental app, that starts with finding a car and ends with returning it.' },
+  { title: 'Architecture & Planning',
+    description: 'I map the data, APIs and user permissions, then break the work into milestones. I plan how to handle cases like two people booking the same car.' },
+  { title: 'Design', video: 1,
+    description: 'I sketch the key screens and build a prototype. We try a booking together and refine any confusing steps.' },
+  { title: 'Development', video: 2,
+    description: 'I connect the interface to the API, write unit tests and check performance with k6 before deployment.' },
 ]
 
 function Visual({ index }: { index:number }) {
@@ -38,8 +43,10 @@ export default function Process() {
       <p>How I take a project from the first conversation to a working product.</p>
     </Reveal>
     <div className="steps">
-      {steps.map(([title,description],i) => <Reveal key={title} className="step">
-        <Visual index={i}/>
+      {steps.map(({title,description,video}) => <Reveal key={title} className="step">
+        {video === undefined
+          ? <div className="architecture" aria-hidden="true"><i/><i/><i/></div>
+          : <Visual index={video}/>}
         <h3>{title}</h3>
         <p>{description}</p>
       </Reveal>)}
