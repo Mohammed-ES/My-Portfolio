@@ -1,136 +1,84 @@
 'use client'
 
-import { motion } from 'framer-motion'
-import { FaMapMarkerAlt, FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa'
+import { FiChevronDown } from 'react-icons/fi'
+import Roll from './Roll'
+import { useState, type FormEvent } from 'react'
+import { email } from './profile'
 
-export default function Contact() {
+const projectGroups = [
+  { label: 'Apps & websites', types: ['Mobile app', 'Website', 'Web application', 'E-learning platform'] },
+  { label: 'Business software', types: ['SaaS platform', 'CRM system', 'Inventory system', 'Backend & APIs'] },
+  { label: 'Specialized projects', types: ['AI & data', '3D game', 'IT & networking', 'Testing & support'] },
+]
 
-  return (
-    <section id="contact" className="py-20 bg-navy relative overflow-hidden">
-      {/* Background blur effect */}
-      <div className="absolute left-1/4 top-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-[120px]"></div>
-      <div className="absolute right-1/4 bottom-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-[120px]"></div>
+// Accept local and international notation, then use one format in the email.
+function moroccanPhone(value: string) {
+  const digits = value.replace(/[\s.-]/g, '')
+  if (!value.trim()) return ''
+  const match = /^(?:0|\+212|00212)([14567]\d{8})$/.exec(digits)
+  return match ? '+212' + match[1] : null
+}
 
-      <div className="container mx-auto px-6 relative z-10">
-        <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="text-center mb-16"
-        >
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            Let&apos;s <span className="text-blue-500">Connect</span>
-          </h2>
-          <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-            Ready to collaborate on your next project? I&apos;d love to hear from you. Let&apos;s create 
-            something amazing together.
-          </p>
-        </motion.div>
+export default function Contact({ compact = false }: { compact?: boolean }) {
+  const [opened, setOpened] = useState(false)
 
-        {/* Contact Info Section */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-          className="text-center mb-12"
-        >
-          <h3 className="text-2xl font-bold text-white mb-4">Get in Touch</h3>
-          <p className="text-gray-400 mb-12 max-w-2xl mx-auto">
-            Whether you have a project in mind, want to discuss opportunities, or just want to say 
-            hello, I&apos;m always open to connecting with fellow developers, designers, and innovators.
-          </p>
+  const [phoneError, setPhoneError] = useState(false)
 
-          {/* Contact Cards - Styled like the image */}
-          <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
-            <motion.a
-              href="mailto:mohammedelouazzani.dev@gmail.com"
-              whileHover={{ y: -5 }}
-              whileTap={{ scale: 0.98 }}
-              className="flex items-center bg-navy/50 border border-blue-900/40 rounded-lg p-6 text-left group transition-all"
-            >
-              <div className="bg-red-500 w-14 h-14 rounded-lg flex items-center justify-center mr-6 text-white text-2xl">
-                <FaEnvelope />
-              </div>
-              <div>
-                <h4 className="text-white font-medium text-lg">Email</h4>
-                <p className="text-gray-400 text-sm">mohammedelouazzani.dev@gmail.com</p>
-              </div>
-              <div className="ml-auto text-gray-600">→</div>
-            </motion.a>
+  function compose(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault()
+    const data = new FormData(event.currentTarget)
+    const subject = String(data.get('project') || 'Portfolio inquiry')
+    const body = [
+      compact ? 'Please get in touch with me.' : data.get('details'),
+      '',
+      data.get('name'),
+      data.get('email'),
+      moroccanPhone(String(data.get('phone') || '')),
+    ].filter(value => value != null).join('\r\n')
+    setOpened(true)
+    window.location.href = 'mailto:' + email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body)
+  }
 
-            <motion.a
-              href="https://www.linkedin.com/in/elouazzani-mohammed-556b03343"
-              target="_blank"
-              rel="noopener noreferrer"
-              whileHover={{ y: -5 }}
-              whileTap={{ scale: 0.98 }}
-              className="flex items-center bg-navy/50 border border-blue-900/40 rounded-lg p-6 text-left group transition-all"
-            >
-              <div className="bg-blue-500 w-14 h-14 rounded-lg flex items-center justify-center mr-6 text-white text-2xl">
-                <FaLinkedin />
-              </div>
-              <div>
-                <h4 className="text-white font-medium text-lg">LinkedIn</h4>
-                <p className="text-gray-400 text-sm">linkedin.com/in/elouazzani-mohammed</p>
-              </div>
-              <div className="ml-auto text-gray-600">→</div>
-            </motion.a>
-
-            <motion.a
-              href="https://github.com/Mohammed-ES"
-              target="_blank"
-              rel="noopener noreferrer"
-              whileHover={{ y: -5 }}
-              whileTap={{ scale: 0.98 }}
-              className="flex items-center bg-navy/50 border border-blue-900/40 rounded-lg p-6 text-left group transition-all"
-            >
-              <div className="bg-gray-700 w-14 h-14 rounded-lg flex items-center justify-center mr-6 text-white text-2xl">
-                <FaGithub />
-              </div>
-              <div>
-                <h4 className="text-white font-medium text-lg">GitHub</h4>
-                <p className="text-gray-400 text-sm">github.com/Mohammed-ES</p>
-              </div>
-              <div className="ml-auto text-gray-600">→</div>
-            </motion.a>
-
-            <motion.div
-              whileHover={{ y: -5 }}
-              whileTap={{ scale: 0.98 }}
-              className="flex items-center bg-navy/50 border border-blue-900/40 rounded-lg p-6 text-left transition-all"
-            >
-              <div className="bg-green-500 w-14 h-14 rounded-lg flex items-center justify-center mr-6 text-white text-2xl">
-                <FaMapMarkerAlt />
-              </div>
-              <div>
-                <h4 className="text-white font-medium text-lg">Location</h4>
-                <p className="text-gray-400 text-sm">Safi, Morocco</p>
-              </div>
-            </motion.div>
-          </div>
-
-          {/* Availability Status */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.4 }}
-            className="mt-14 border border-green-700/30 bg-green-900/10 rounded-lg py-4 px-6 max-w-lg mx-auto"
-          >
-            <div className="flex items-center justify-center gap-3">
-              <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
-              <span className="text-green-400 font-medium">Available for new opportunities</span>
-            </div>
-            <p className="text-gray-400 text-sm mt-2">
-              Currently open to full-time positions and freelance projects
-            </p>
-          </motion.div>
-        </motion.div>
-
-        {/* Formulaire de contact supprimé comme demandé */}
-      </div>
-    </section>
-  )
+  return <div>
+    <form className={compact ? 'quick-mail' : 'contact-card'} onSubmit={compose} method="post">
+      {compact ? <input type="email" aria-label="Your email" name="email" autoComplete="email" placeholder="Enter Email" required /> :
+        <>
+          <label>Name<input name="name" placeholder="Full Name" autoComplete="name" required maxLength={80} /></label>
+          <label>Email<input type="email" name="email" placeholder="Email Address" autoComplete="email" required /></label>
+          <label>Phone <span className="optional">(optional)</span>
+            <input type="tel" name="phone" placeholder="06 12 34 56 78" autoComplete="tel"
+              aria-describedby="phone-help" aria-invalid={phoneError} maxLength={24}
+              onInput={event => {
+                const field = event.currentTarget
+                const valid = moroccanPhone(field.value) !== null
+                field.setCustomValidity(valid ? '' : 'Use a Moroccan number, e.g. 06 12 34 56 78 or +212 6 12 34 56 78.')
+                if (valid) setPhoneError(false)
+              }}
+              onBlur={event => setPhoneError(!event.currentTarget.validity.valid)}
+              onInvalid={() => setPhoneError(true)}
+            />
+            <span id="phone-help" className="phone-help" aria-live="polite">
+              {phoneError ? 'Enter a Moroccan number, e.g. 06 12 34 56 78.' : 'Morocco · Local or +212'}
+            </span>
+          </label>
+          <label>Project type <span className="optional">(optional)</span>
+            <span className="project-select">
+              <select name="project" defaultValue="">
+                <option value="">Choose a project</option>
+                {projectGroups.map(group => <optgroup key={group.label} label={group.label}>
+                  {group.types.map(type => <option key={type}>{type}</option>)}
+                </optgroup>)}
+                <option>Other</option>
+              </select>
+              <FiChevronDown aria-hidden="true" />
+            </span>
+          </label>
+          <label className="brief">Project Details
+            <textarea name="details" placeholder="Project Details" rows={5} required maxLength={1200} />
+          </label>
+        </>}
+      <button type="submit"><Roll>{compact ? 'Email me' : 'Open email draft'}</Roll></button>
+    </form>
+    {opened && <p className="draft-note" role="status">Send the draft in your email app. If it didn’t open, write to {email}.</p>}
+  </div>
 }
