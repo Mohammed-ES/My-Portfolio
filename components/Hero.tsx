@@ -7,6 +7,8 @@ import { FiArrowUpRight } from 'react-icons/fi'
 import Link from 'next/link'
 import Image from 'next/image'
 
+const waveStart = 'M-80 360 C220 350 340 130 670 274 S1000 475 870 180 S1100 430 1600 200'
+const waveEnd = 'M-80 220 C220 460 340 155 670 225 S1090 420 825 90 S1100 530 1600 160'
 const lines = ['Hi, I’m Mohammed.', 'I build modern']
 const specialties = ['web applications.', 'mobile apps.', 'software systems.', '3D games.']
 
@@ -44,11 +46,11 @@ export default function Hero() {
   return <section className="hero" id="home" ref={ref}>
     <motion.div className="light" aria-hidden="true" style={reduced ? {} : { x, scale }}>
       <svg viewBox="0 0 1500 600" preserveAspectRatio="none">
-        <motion.path animate={reduced ? {} : { d: [
-          'M-80 360 C220 350 340 130 670 274 S1000 475 870 180 S1100 430 1600 200',
-          'M-80 220 C220 460 340 155 670 225 S1090 420 825 90 S1100 530 1600 160'
-        ] }} transition={{ repeat: Infinity, repeatType: 'reverse', duration: 5, ease: 'easeInOut' }}
-          d="M-80 360 C220 350 340 130 670 274 S1000 475 870 180 S1100 430 1600 200"/>
+        <path d={waveStart}>
+          {!reduced && <animate attributeName="d" values={`${waveStart};${waveEnd};${waveStart}`}
+            dur="10s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1"
+            keySplines="0.42 0 0.58 1;0.42 0 0.58 1" />}
+        </path>
       </svg>
     </motion.div>
     <motion.div className="art" style={reduced ? {} : { y, scale }}>
