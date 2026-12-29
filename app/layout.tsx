@@ -1,12 +1,20 @@
+import SmoothScroll from '@/components/SmoothScroll'
+import 'lenis/dist/lenis.css'
+import Header from '@/components/Header'
+import Footer from '@/components/Footer'
 import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
 import './globals.css'
 
-const inter = Inter({ subsets: ['latin'] })
-
 export const metadata: Metadata = {
-  title: 'Portfolio | Full-Stack Developer',
-  description: '1st-year Computer Science student passionate about web development & cybersecurity',
+  icons: {
+    icon: ['/favicons/icon-32.png', '/favicons/icon-512.png'],
+    apple: '/favicons/icon-180.png',
+  },
+  title: {
+    default: 'Mohammed El Ouazzani | Full-Stack Developer',
+    template: '%s | Mohammed El Ouazzani',
+  },
+  description: 'Portfolio of Mohammed El Ouazzani, a full-stack developer and artificial intelligence student working on web and mobile apps, software systems and 3D games.',
 }
 
 export default function RootLayout({
@@ -16,7 +24,16 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={inter.className} suppressHydrationWarning>{children}</body>
+      <body>
+        <noscript><style>{'.scroll-reveal > div { opacity:1!important;transform:none!important }'}</style></noscript>
+        <div className="curtain" aria-hidden="true">
+          {[2,1,0,1,2].map((delay,i) => <i key={i} style={{ animationDelay: (1.32 + delay*.21)+'s' }} />)}
+        </div>
+        <SmoothScroll />
+        <Header />
+        {children}
+        <Footer />
+      </body>
     </html>
   )
 }
