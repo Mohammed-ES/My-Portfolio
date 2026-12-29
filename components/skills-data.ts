@@ -13,7 +13,7 @@ export const skills = [
     tools:['Java','C','Python','FastAPI','Pydantic','SQLAlchemy','Alembic','PostgreSQL','Supabase','Redis','PHP','Laravel','MySQL','Node.js','Express'] },
   { title:'AI', focus:'& data', example:'edu-planning',
     description:'I’m studying artificial intelligence, with a focus on machine learning and deep learning. I’ve also integrated Gemini into an academic planner.',
-    tools:['Python','Google Colab','Jupyter','Anaconda','MCP','Gemini API','scikit-learn','NumPy','pandas','Recharts','Chart.js'] },
+    tools:['Python','Hugging Face','Google Colab','Jupyter','Anaconda','MCP','Gemini API','scikit-learn','NumPy','pandas','Recharts','Chart.js'] },
   { title:'3D games', focus:'& modeling', example:'attack-watcher',
     description:'My team and I built a 3D game. I work on models, interactive scenes and animation for the web.',
     tools:['Blender','Unity','WebGL','GSAP','Three.js','React Three Fiber','Drei','Framer Motion'] },

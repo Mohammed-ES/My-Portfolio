@@ -26,6 +26,7 @@ const logos: Record<string, [IconType, string]> = {
   'Google Colab': [SiGooglecolab, '#f9ab00'],
   Jupyter: [SiJupyter, '#f37626'],
   Anaconda: [SiAnaconda, '#44b872'],
+  'Hugging Face': [() => <svg width="1em" height="1em"><image href="/huggingface.svg" width="100%" height="100%" /></svg>, '#ffd21e'],
   MCP: [() => <svg viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true"><image href="/mcp.svg" width="24" height="24" /></svg>, '#fff'],
   Nmap: [FiTarget, '#77bdeb'],
   Alembic: [FiDatabase, '#f1be80'],

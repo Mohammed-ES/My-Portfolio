@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import { FiArrowUpRight } from 'react-icons/fi'
 import Reveal from './Reveal'
 
 const questions = [
@@ -26,7 +27,7 @@ export default function Faq() {
             {question}<span aria-hidden="true" />
           </button></h3>
           <div className="answer" id={'answer-'+i} aria-hidden={!open}>
-            <div><p>{answer}{i===4 && <> <a tabIndex={open ? 0 : -1} href="/work">View work ↗</a></>}</p></div>
+            <div><p>{answer}{i===4 && <> <a tabIndex={open ? 0 : -1} href="/work">View work <FiArrowUpRight aria-hidden="true" className="inline" /></a></>}</p></div>
           </div>
         </Reveal>
       })}
