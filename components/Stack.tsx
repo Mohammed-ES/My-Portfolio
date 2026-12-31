@@ -1,5 +1,5 @@
 import type { IconType } from 'react-icons'
-import { FiLayout, FiUsers, FiSmile, FiGrid, FiTrendingUp, FiMousePointer, FiSearch, FiPlayCircle, FiActivity, FiBarChart2, FiBox, FiCheckCircle, FiDatabase, FiLayers, FiTerminal, FiTarget } from 'react-icons/fi'
+import { FiLayout, FiUsers, FiGrid, FiPlayCircle, FiActivity, FiBarChart2, FiBox, FiCheckCircle, FiDatabase, FiLayers, FiTerminal, FiTarget } from 'react-icons/fi'
 import { SiC, SiFigma, SiVmware, SiAnaconda, SiBlender, SiGooglecolab, SiJupyter, SiKalilinux, SiWireshark } from 'react-icons/si'
 import { FaWindows } from 'react-icons/fa'
 import {
@@ -9,12 +9,8 @@ import {
 const logos: Record<string, [IconType, string]> = {
   UI: [FiLayout, '#b29fff'],
   UX: [FiUsers, '#64deff'],
-  CX: [FiSmile, '#ffa871'],
   'Design systems': [FiGrid, '#c9aaff'],
   Animation: [FiPlayCircle, '#eb99d6'],
-  KPI: [FiTrendingUp, '#6fdea4'],
-  CTA: [FiMousePointer, '#ff7952'],
-  SEO: [FiSearch, '#85bcff'],
   Figma: [SiFigma, '#ff7961'],
   VMware: [SiVmware, '#8bcc50'],
   C: [SiC, '#83a6da'],
