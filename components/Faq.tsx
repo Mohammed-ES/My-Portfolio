@@ -13,7 +13,7 @@ const questions = [
 ]
 
 export default function Faq() {
-  const [active,setActive] = useState(0)
+  const [active,setActive] = useState(-1)
   return <section id="faq" className="wrap block-space faq">
     <Reveal className="center">
       <span className="tag">Pricing</span>
