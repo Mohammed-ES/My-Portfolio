@@ -412,22 +412,21 @@ html:has(#mobile-menu[open]) { overflow:hidden }
 #mobile-menu small { color:var(--orange); font-size:13px; letter-spacing:0 }
 #mobile-menu nav svg { margin-left:auto; color:#999; font-size:.58em; transition:transform .25s }
 #mobile-menu nav a:is(:active,:focus-visible,:hover) svg { color:var(--orange); transform:translate(2px,-2px) }
+#mobile-menu .pill { justify-content:center; gap:10px; font-size:18px; margin-bottom:12px; min-height:48px }
 .menu-email { font-size:clamp(13px,4vw,18px); min-height:44px; letter-spacing:-.035em }
 .menu-email svg { color:var(--orange); flex:none }
 @keyframes menu-enter { from { transform:translateX(30px); opacity:0 } }
 @keyframes menu-link { from { transform:translateY(16px); opacity:0 } }
 @media(max-width:1024px) {
   header { height:calc(80px + env(safe-area-inset-top)); padding-top:env(safe-area-inset-top); gap:10px }
-  header nav { display:none }
+  header nav,header .pill { display:none }
   header .menu-toggle { display:flex }
-  header .pill { min-height:44px; margin-left:auto; padding:10px 16px; font-size:15px; gap:6px }
   .brand { font-size:clamp(19px,4.8vw,25px) }
   .gallery button { min-height:44px }
   .service-body p { margin-top:0 }
 }
 @media(max-width:370px) {
   header { gap:6px }
-  header .pill { font-size:13px; padding-inline:10px }
   .brand { font-size:17px }
 }
 @media(max-height:500px) and (orientation:landscape) {
