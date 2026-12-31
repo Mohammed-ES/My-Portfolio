@@ -19,7 +19,7 @@ export default function Footer() {
     <div className="wrap">
       <Reveal className="footer-grid">
         <div>
-          <Link className="brand" href="/#home"><em>Mohammed<span aria-hidden="true">.</span></em></Link>
+          <Link className="brand" href="/#home"><em>Mohammed<span>-ES</span></em></Link>
           <h2>Let’s work <em>together!</em></h2>
           <a className="email" href={'mailto:'+email}>{email}</a>
           <Contact compact />

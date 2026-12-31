@@ -28,7 +28,7 @@ export default function Header() {
 
   return <>
     <header className="wrap">
-      <Link className="brand" href="/#home"><em>Mohammed<span aria-hidden="true">.</span></em></Link>
+      <Link className="brand" href="/#home"><em>Mohammed<span>-ES</span></em></Link>
       <nav aria-label="Main">
         {links.slice(1).map(([label,href]) =>
           <Link key={label} href={href}><Roll>{label}</Roll></Link>)}
@@ -41,7 +41,7 @@ export default function Header() {
       onClick={event=>{ if (event.target === event.currentTarget) close() }}>
       <div className="menu-panel">
         <div className="menu-top">
-          <Link className="brand" href="/#home" onClick={close}><em>Mohammed<span aria-hidden="true">.</span></em></Link>
+          <Link className="brand" href="/#home" onClick={close}><em>Mohammed<span>-ES</span></em></Link>
           <button className="menu-toggle" aria-label="Close menu" onClick={close}><FiX/></button>
         </div>
         <nav aria-label="Mobile">
