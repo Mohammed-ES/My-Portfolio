@@ -48,7 +48,7 @@ export default function Projects({ all = false }: { all?: boolean }) {
   }
   return <section id="work" className="wrap block-space" aria-label="Selected projects">
     <Reveal className="center work-title"><span className="tag">Work</span><Title>Selected <em>work</em></Title>
-      <p>A selection of web platforms, mobile apps and games I’ve built, from the first interface to the working product.</p>
+      <p>Explore the web platforms, mobile apps and games I’ve built, from real-time classroom attendance to cybersecurity simulations.</p>
     </Reveal>
     <div className={direction < 0 ? 'backward' : 'forward'} aria-live={all ? 'off' : 'polite'}>
       {(all ? projects : [projects[index]]).map((project,i)=>
