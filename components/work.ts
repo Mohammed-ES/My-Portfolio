@@ -21,10 +21,10 @@ export const projects: Project[] = [
   },
   {
     id: 'ecampus', title: 'Ecampus Scan',
-    service: 'Academic attendance',
-    description: 'I developed Ecampus Scan under the supervision of faculty and university administrators. Rotating QR codes let students check in and instructors review attendance.',
-    links: [['https://scan.ests2026.dpdns.org/', 'Ecampus Scan']],
-    media: [['ecampus-scan.jpg', 'Academic attendance portal']],
+    service: 'Real-time attendance tracking',
+    description: 'I built Ecampus Scan with guidance from university faculty and administrators. Students scan a rotating QR code to check in. Instructors see arrivals in real time and can export attendance records after class.',
+    links: [['https://scan.ests2026.dpdns.org/', 'Visit Ecampus Scan']],
+    media: [['ecampus-home.jpg', 'University attendance platform homepage with staff portal access']],
   },
   {
     id: 'cyber-atlas', title: 'Cyber Atlas',
