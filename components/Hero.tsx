@@ -37,10 +37,10 @@ export default function Hero() {
   const ref = useRef<HTMLElement>(null)
   const reduced = useReducedMotion()
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
-  const y = useTransform(scrollYProgress, [0, 1], ['0%', '27%'])
-  const scale = useTransform(scrollYProgress, [0, 1], [1, 1.14])
-  const lift = useTransform(scrollYProgress, [0, 1], [0, -110])
-  const opacity = useTransform(scrollYProgress, [0.2, 0.72], [1, 0])
+  const y = useTransform(scrollYProgress, [0, 1], ['0%', '-3%'])
+  const scale = useTransform(scrollYProgress, [0, 1], [1, 1.045])
+  const lift = useTransform(scrollYProgress, [0, 1], [0, -64])
+  const opacity = useTransform(scrollYProgress, [0.35, 0.9], [1, 0])
   const x = useTransform(scrollYProgress, [0, 1], ['0%', '-19%'])
 
   return <section className="hero" id="home" ref={ref}>

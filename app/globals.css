@@ -20,11 +20,12 @@ a:hover,summary:hover { color:var(--orange) }
 .pill { padding:15px 24px; border-radius:99px; color:black; background:white; letter-spacing:-.025em }
 .hot,.paper .pill { background:var(--orange); color:#080808 }
 .pill:hover { transform:translateY(-3px); background:#ff793b; color:black }
-.hero { position:relative; isolation:isolate; overflow:hidden; display:grid; min-height:max(760px,100svh); padding:130px 0 70px }
+.hero { position:relative; isolation:isolate; overflow:hidden; display:grid; min-height:max(800px,108svh); padding:130px 0 100px }
+.hero::after { content:''; position:absolute; inset:auto 0 0; height:clamp(65px,12svh,160px); pointer-events:none; background:linear-gradient(transparent,#000) }
 .light { position:absolute; inset:17% -12% -10% -4%; z-index:-2; pointer-events:none }
 .light svg { width:100%; height:100%; fill:none; stroke:#fa4800; stroke-width:52; opacity:.66; filter:blur(32px) }
 .light::before { content:''; position:absolute; inset:0; background:radial-gradient(ellipse at 29% 48%,#b233005c,transparent 52%) }
-.art { position:absolute; right:max(-3vw,calc(50% - 845px)); width:min(43vw,max(470px,63svh),800px); bottom:0; z-index:-1 }
+.art { position:absolute; right:max(-2vw,calc(50% - 845px)); width:min(45vw,max(480px,66svh),800px); bottom:3svh; z-index:-1; transform-origin:bottom center }
 .art img { width:100%; mask-image:linear-gradient(black 80%,transparent 100%); animation:rise .9s ease-out }
 .art img { filter:brightness(.9) contrast(1.08) }
 .hero h1 { animation:none; font-size:clamp(40px,4.65vw,74px); color:#eaeaea }
@@ -128,14 +129,8 @@ footer nav a > span:last-child { margin-left:auto; font-size:14px }
   .brand { font-size:clamp(14px,4vw,20px); margin-right:auto; gap:3px }
   .pill { padding:13px 16px; gap:6px }
   .actions,header,.bottom { font-size:14px; gap:14px }
-  .hero { display:flex; flex-direction:column-reverse; min-height:0; padding:112px 0 0 }
-  .art { position:relative; width:min(90%,480px); margin:0 auto }
-  .light { inset:auto -24% 0 -20%; height:100vw }
-  .light svg { filter:blur(17px) }
-  .hero h1 { font-size:9.7vw; margin:18px 0 }
   .profile { grid-template-columns:100%; gap:0 }
   .avatar { width:min(70%,260px) }
-  .intro p { max-width:100% }
   p { font-size:16px }
   .actions { margin-top:24px; flex-wrap:wrap }
   .block-space,.paper { padding-block:68px }
@@ -231,8 +226,15 @@ header { animation:rise .65s 1.9s both }
   .stats div+div { padding-left:4% }
   .stats dt { font-size:12px }
   .stats { gap:6px }
-  .hero h1 { font-size:9.5vw }
   .contact-card button { font-size:16px }
+}
+@media(max-width:760px), (max-width:1100px) and (orientation:portrait) {
+  .hero { display:flex; flex-direction:column-reverse; min-height:100svh; padding:calc(112px + env(safe-area-inset-top)) 0 clamp(32px,6svh,72px); gap:28px }
+  .art { position:relative; right:auto; bottom:auto; width:min(94%,max(480px,56vw)); margin:0 auto }
+  .light { inset:auto -24% 0 -20%; height:100vw }
+  .light svg { filter:blur(17px) }
+  .hero h1 { font-size:min(9.5vw,66px); margin:18px 0 }
+  .intro p { max-width:540px }
 }
 @media(max-width:430px) {
   .contact-info address { font-size:min(4.25vw,16px) }
